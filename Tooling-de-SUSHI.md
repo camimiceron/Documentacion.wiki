@@ -47,4 +47,23 @@ Comando para poder dirigirse hacia otro directorio de la siguiente manera _cd.._
 
 ## DIR 
 
-Este comando es utilizado para visualizar todos los archivos contenidos y carpetas alojadas dentro de la ubicación en la que el usuario se encuentra. 
+Este comando es utilizado para visualizar todos los archivos contenidos y carpetas alojadas dentro de la ubicación en la que el usuario se encuentra.
+
+# Derechos de administrador 
+
+En cuanto a los problemas que podemos encontrar al momento de ejecutar los programas anteriormente descargados es que necesitan ser utilizados como una cuenta administrador del equipo. Para esto se puede realizar el cambio de dos maneras, la primera de ellas:
+
+* Abrir la opción configuración del menú de inicio. 
+* Seleccionar "cuentas" para acceder a todas las opciones de usuarios. 
+* Abrir familias y otros usuarios. 
+* Mostrara un listado de todos los usuarios del sistema y debe seleccionar el que sea de interés. 
+* Finalmente se debe elegir la opción cambiar tipo de cuenta y seleccionar la opción deseada, en este caso cuenta administrador. 
+
+La segunda manera de realizarlo es:
+
+* Abrir en el buscador de Windows y abrir el panel de control del equipo. 
+* Tocar la pestaña de cuentas de usuario.
+* Una vez dentro se debe pulsar la opción "Administrar otras cuentas de usuarios".
+* Seleccionar la cuenta de usuario que se desea cambiar de tipo de cuenta. 
+* Una vez seleccionada se pulsa la opción "Cambiar el tipo de cuenta" y realizar el cambio requerido.  
+ 
