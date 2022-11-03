@@ -41,7 +41,7 @@ Esto debe arrojar la versión de SUSHI que fue instalada.
 
 Tener manejo del CMD nos permite poder utilizar SUSHI desde esta ventana sin la necesidad de tener otra interfaz. Para ello es importante conocer algunos de los comandos más habituales.
 
-## cd
+## CD
 
 Comando para poder dirigirse hacia otro directorio de la siguiente manera _cd.._. De igual manera el comando anterior permite devolverse entre de las carpetas y dirigirse a un nivel superior. 
 
