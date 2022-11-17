@@ -24,7 +24,7 @@ Estructura de un CodeSystem:
 2. Definir las palabras claves recomendadas, estas son: Id, Title y Descriptiom. 
 3. Se continua agregando los códigos, tiene que hacerse uno por regla. Para esto se utiliza la siguiente sintaxis: 
 
-* #{código} "{display de visualización}" "{definición de la cadena}
+*#{código} "{display de visualización}" "{definición de la cadena}
 
 ## Ejemplos
 
