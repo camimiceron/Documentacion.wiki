@@ -18,7 +18,11 @@ Estructura de un ValueSet es de la siguiente manera:
 1. Declaración de un ValueSet. 
 2. Definir las palabras claves recomendadas, las cuales son: Id, Title y Description. 
 3. El contenido del ValueSet se define mediante reglas de inclusión, siguiendo la siguiente sintaxis:
-- 
+- Código simple: * include {Coding} 
+- Todos los códigos de otro ValueSet: * include codes from valueset {ValueSet}
+- Todos los códigos de un CodeSystem: * include codes from system {CodeSystem}
+- Códigos que se encuentran en la intersección de un valueset y opcionalmente en un codesystem: * include codes from system {CodeSystem} and valueset {ValueSet} and {ValueSet2}...
+- Códigos filtrados de un sistema de códigos: * include codes from system {CodeSystem} where {filter1} and {filter2}...  
 
 ## CodeSystem 
 Estructura de un CodeSystem: 
@@ -26,7 +30,7 @@ Estructura de un CodeSystem:
 2. Definir las palabras claves recomendadas, estas son: Id, Title y Descriptiom. 
 3. Se continua agregando los códigos, tiene que hacerse uno por regla. Para esto se utiliza la siguiente sintaxis: 
 
-*#{código} "{display de visualización}" "{definición de la cadena}
+*#{code} "{display string}" "{definition string}
 
 ## Ejemplos
 
