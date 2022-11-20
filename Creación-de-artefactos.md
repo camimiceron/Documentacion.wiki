@@ -41,6 +41,14 @@ Proceso de asociar un elemento ya codificado con un conjunto de valores posibles
 
 Fuerzas de unión son las mismas ya definidas en FHIR, las cuales son: example, preferred, extensible y required. Si esta no se especifica se asume que se trata de required. 
 
+Tratándose de las reglas relaciones a binding las que se encuentran definidas en FHIR también son aplicables a FSH Shorthand. En particular:
+
+- Cuando se restringe un binding existente, la fuerza de enlace solo puede permanecer igual o ser mayor. Como por ejemplo si el enlace es preferred al reemplazarlo solo puede ser por uno extensible o required. 
+
+- Conjunto de valores del tipo required puede ser reemplazado por otro conjunto de valores del mismo tipo, si los códigos del nuevo conjunto son un subconjunto de los códigos en el conjunto de valores original. 
+
+- En el caso de binding extensibles, al usar un nuevo conjunto de valores este puede contener códigos que no estén el conjunto de valores ya existente. Sin embargo los códigos adicionales NO deben signficados que ya se encuentren cubiertos por otros conjuntos de valores base. 
+
 ## Uso de CS y VS 
 
 # Indentado 
