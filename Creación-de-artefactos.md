@@ -59,9 +59,25 @@ Tratándose de las reglas relaciones a binding las que se encuentran definidas e
 ## Uso no numerado 
 
 # Slicing 
+En FSH Shorthand el slicing se aborda en 3 pasos: 
+- Primero de ellos es especificar la lógica del slicing. 
+- Segundo definir los slices. 
+- Finalmente restringir el contenido de cada slice´s.
 
 ## Creación
+Slices en FHIR requieren que se especifique una ruta, un tipo y las reglas del discriminador, lo cual se encuentra más adelante. 
+
+
 ## Discriminador 
+La ruta del discriminador identifica el elemento que se va a dividir, por lo general suele ser un elemento de cardinalidad múltiple. 
+
+Cada discriminador contiene un par de valores, por un lado, se encuentra el tipo que indica cómo se procesa el campo al momento de evaluar el discriminador y por otra parte, esta la expresión FHIRPath que identifica el elemento que se encuentra en el discriminador. Se tiene 5 tipos de procesamientos diferentes para discriminadores:
+1. value: slices tienen diferentes valores en el elemento nomidado. 
+2. exists: slices se diferencias por la presencia o ausencia del elemento nominado. 
+3. pattern: slices tienen diferentes valores en el elemento nominado, esto determinado al probarlos contra el ElementDefinition.pattern[x] aplicado. 
+4. type: slices se diferencian por el tipo de elemento nominado.  
+5. profile: slices diferenciados por la conformidad del elemento designado con un perfil especificado. En el caso de que la ruta especificada sea .resolve() este es un perfil de destino en la referencia, en este caso se requiere la validación por los posibles perfiles para diferenciar los cortes. 
+
 ## Caracterización 
 ## Uso 
 
