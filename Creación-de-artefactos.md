@@ -82,8 +82,17 @@ Cada discriminador contiene un par de valores, por un lado, se encuentra el tipo
 ## Uso 
 
 # Extensiones 
-
 ## Creación 
+Una extensión puede tener valores, un elemento value[x], o también puede tener subextensiones, sin embargo no puede tener ambos. 
+
+En la creación de una extensión, esta se especifica mediante la palabra clave contains 
+
+### Simple
+En el caso de una extensión simple, el value[x] tiene que estar restringido. 
+
+### Compleja 
+En una extensión compleja, la matriz de dicha extensión debe dividirse
+
 ## Uso en ejemplos 
 
 # Ejemplos 
