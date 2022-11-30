@@ -20,7 +20,7 @@ Dentro del archivo debe fijar los siguiente estilos:
 Dentro de la carpeta _"includes"_ previamente creada, se debe generar un archivo llamado _append.fragment-css.html. 
 Finalmente se debe agregar el siguiente fragmento XHTML:
 
-<link href = "assets/css/myproject.css" rel = "stylesheet"/>
+_link href = "assets/css/myproject.css" rel = "stylesheet"/_
 
 ## Cambio de logo
 ### Paso 1: Creación de ruta dentro del template local. 
