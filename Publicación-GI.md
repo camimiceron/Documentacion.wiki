@@ -14,7 +14,7 @@ Dentro de la carpeta imágenes, debe situar el tipo de icono que desee en el enc
 Es importante asegurarse de tener una licencia para poder utilizar dicha imagen. 
 
 ### Paso 3: Complementar el encabezado
-En la carpeta de template local, se debe crear una ruta _"includes"_, posterior a esto debe generar un archivo llamado _"_append.fragment-header.html"_ y finalmente dentro de este archivo debe poner un fragmento XHTML. 
+En la carpeta de template local, se debe crear una ruta _"includes"_, posterior a esto debe generar un archivo llamado _"_ append.fragment-header.html"_ y finalmente dentro de este archivo debe poner un fragmento XHTML. 
 
 PONER EJEMPLO
 
