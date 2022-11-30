@@ -4,8 +4,25 @@
 
 ## Configuración 
 ## Cambio de color 
-## Cambio de logo
+### Paso 1: Creación de la ruta 
+Dentro del template local, debe crearse una ruta llamada _"content/assets/css"_
 
+### Paso 2: Creación del archivo _"myprojects.css"_
+
+### Paso 3: Establecer estilos
+Dentro del archivo debe fijar los siguiente estilos:
+-#segment-footer > .container {background-color: #888888;} 
+.navbar-inverse {background-color: #88888;}
+
+### Paso 4: Complementar el encabezado del template para que apunte a su css
+
+### Paso 5: Fragmento XHTML 
+Dentro de la carpeta _"includes"_ previamente creada, se debe generar un archivo llamado _append.fragment-css.html. 
+Finalmente se debe agregar el siguiente fragmento XHTML:
+
+_<link href = "assets/css/myproject.css" rel = "stylesheet"/>_
+
+## Cambio de logo
 ### Paso 1: Creación de ruta dentro del template local. 
 Dentro de la carpeta del template local, debe crearse una ruta _"content/assests/images"_
 
