@@ -18,7 +18,8 @@ Dentro del template local, debe crearse una ruta llamada _"content/assets/css"_
 
 ### Paso 3: Establecer estilos
 Dentro del archivo debe fijar los siguiente estilos:
--#segment-footer > .container {background-color: #888888;} 
+
+- #segment-footer > .container {background-color: #888888;} 
 .navbar-inverse {background-color: #88888;}
 
 ### Paso 4: Complementar el encabezado del template para que apunte a su css
