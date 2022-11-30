@@ -7,17 +7,9 @@
 Primero debe especificar un nombre único, debe declarar una base y una dependencia del template base. 
 
 En el siguiente ejemplo se observa el template llamado _"myTemplate"
-_ {
-   "name": "myTemplate",
-   "version": "0.1",
-   "type": "fhir.template",
-   "license": "CC0-1.0",
-   "description": "My FHIR Template",
-   "base": "hl7.fhir.template",
-   "dependencies": {
-   "hl7.fhir.template": "0.0.5
-   }
-  }_
+PONER IMAGEN DE EJEMPLO
+
+
 ## Cambio de color 
 ### Paso 1: Creación de la ruta 
 Dentro del template local, debe crearse una ruta llamada _"content/assets/css"_
