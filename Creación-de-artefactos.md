@@ -1,6 +1,19 @@
 # Configuración GI 
 
 ## Configuración 
+Debe realizarse mediante el archivo _sushi-config.yaml_, un archivo escrito en YML. En este archivo debe proporcionarse algunos valores para el proyecto FSH, como mínimo deben especificarse los siguientes elementos: 
+- id
+- canonica 
+- nombre 
+- estado 
+- version 
+- fhirVersion 
+- derecho de autor
+- etiqueta de lanzamiento
+
+En un proyecto oficial de HL7, el id y la canónica son asignadas por FHIR Product Director. 
+La canónica se refiere a la base canónica de l GI, NO A LA URL del recurso GI. 
+
 ## Parámetros
 ## Menú 
 
