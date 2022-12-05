@@ -20,7 +20,7 @@ También se encuentra el archivo _ig.ini_ en este se incluyen la ruta de la fuen
 ### Versión 
 
 ### Jurisdicción 
-IG Publisher se puede configurar para que complete automáticamente la jurisdicción en cualquier recurso donde se encuentre _Resource].jurisdiction_
+IG Publisher se puede configurar para que complete automáticamente la jurisdicción en cualquier recurso donde se encuentre _[Resource].jurisdiction_
 
 ## Menú 
 
