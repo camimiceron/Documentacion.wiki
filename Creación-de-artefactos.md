@@ -12,7 +12,7 @@ Debe realizarse mediante el archivo _sushi-config.yaml_, un archivo escrito en Y
 - etiqueta de lanzamiento
 
 En un proyecto oficial de HL7, el id y la canónica son asignadas por FHIR Product Director. 
-La canónica se refiere a la base canónica de l GI, NO A LA URL del recurso GI. 
+La canónica se refiere a la base canónica de la GI, NO a la URL del recurso GI. 
 
 ## Parámetros
 ## Menú 
