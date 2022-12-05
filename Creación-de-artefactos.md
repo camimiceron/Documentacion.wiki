@@ -14,7 +14,14 @@ Debe realizarse mediante el archivo _sushi-config.yaml_, un archivo escrito en Y
 En un proyecto oficial de HL7, el id y la canónica son asignadas por FHIR Product Director. 
 La canónica se refiere a la base canónica de la GI, NO a la URL del recurso GI. 
 
+También se encuentra el archivo _ig.ini_ en este se incluyen la ruta de la fuente de la GI y además el template de la misma, ya sean oficiales o locales. Además de las versiones compatibles con dicho template. 
+
 ## Parámetros
+### Versión 
+
+### Jurisdicción 
+IG Publisher se puede configurar para que complete automáticamente la jurisdicción en cualquier recurso donde se encuentre _Resource].jurisdiction_
+
 ## Menú 
 
 # Estructura
