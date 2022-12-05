@@ -52,6 +52,10 @@ Tratándose de las reglas relaciones a binding las que se encuentran definidas e
 ## Uso de CS y VS 
 
 # Indentado 
+El indentado es utilizado para no escribir toda la ruta anteriormente escrita. 
+Por cada indentación es que se deja de utilizar una especificación de la ruta. 
+
+**Es importante tener en cuenta que el uso de indentado NO es recomendable en los ejemplos**
 
 # Estructura Sintáctica 
 
