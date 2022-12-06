@@ -59,7 +59,7 @@ Estructura de un CodeSystem:
 ## Definición
 Proceso de asociar un elemento ya codificado con un conjunto de valores posibles. 
 
-Fuerzas de unión son las mismas ya definidas en FHIR, las cuales son: example, preferred, extensible y required. Si esta no se especifica se asume que se trata de required. 
+Fuerzas de unión son las mismas ya definidas en FHIR, las cuales son: _example_, _preferred_, _extensible_ y _required_. Si esta no se especifica se asume que se trata de _required_. 
 
 Tratándose de las reglas relaciones a binding las que se encuentran definidas en FHIR también son aplicables a FSH Shorthand. En particular:
 
@@ -70,6 +70,11 @@ Tratándose de las reglas relaciones a binding las que se encuentran definidas e
 - En el caso de binding extensibles, al usar un nuevo conjunto de valores este puede contener códigos que no estén el conjunto de valores ya existente. Sin embargo los códigos adicionales NO deben signficados que ya se encuentren cubiertos por otros conjuntos de valores base. 
 
 ## Uso de CS y VS 
+### CodeSystem (CS) 
+El recurso CS se utiliza para declarar la existencia de un sistema de códigos. Estos pueden ser utilizados en ValueSet. Adicionalmente también son utilizados para definir complementos que amplían un sistema de códigos ya existente con designaciones y propiedades adicionales. 
+
+### ValueSet (VS)
+VS utilizan recursos de CodeSystem, y para referirse a ellos lo hace a través de su referencia canónica. Los VS se utilizan en _StructureDefinition_, _OperationDefinition_, _Questionnaire_, entre otros recursos para especificar los contenidos permitidos para elementos codificados o reglas comerciales para el procesamiento de datos. 
 
 # Indentado 
 El indentado es utilizado para no escribir toda la ruta anteriormente escrita. 
