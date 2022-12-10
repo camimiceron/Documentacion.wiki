@@ -110,6 +110,8 @@ Cada discriminador contiene un par de valores, por un lado, se encuentra el tipo
 
 ## Caracterización 
 
+IMAGEN
+
 ## Uso 
 Esta herramienta utilizada cuando se requiere definir múltiples conjuntos de restricciones para un caso de uso específico para un elemento de recurso o un grupo de elementos complejos. El slicing puede utilizarse con elementos repetidos, elección de tipo o no repetidos. 
 
