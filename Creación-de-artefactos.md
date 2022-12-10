@@ -88,14 +88,15 @@ Por cada indentación es que se deja de utilizar una especificación de la ruta.
 ## Uso no numerado 
 
 # Slicing 
+## Creación
+Slices en FHIR requieren que se especifique una ruta, un tipo y las reglas del discriminador, información que se encuentre más adelante. 
+
 En FSH Shorthand el slicing se aborda en 3 pasos: 
 - Primero de ellos es especificar la lógica del slicing. 
 - Segundo definir los slices. 
 - Finalmente restringir el contenido de cada slice´s.
 
-## Creación
-Slices en FHIR requieren que se especifique una ruta, un tipo y las reglas del discriminador, lo cual se encuentra más adelante. 
-
+IMAGEN
 
 ## Discriminador 
 La ruta del discriminador identifica el elemento que se va a dividir, por lo general suele ser un elemento de cardinalidad múltiple. 
@@ -108,7 +109,9 @@ Cada discriminador contiene un par de valores, por un lado, se encuentra el tipo
 5. profile: slices diferenciados por la conformidad del elemento designado con un perfil especificado. En el caso de que la ruta especificada sea .resolve() este es un perfil de destino en la referencia, en este caso se requiere la validación por los posibles perfiles para diferenciar los cortes. 
 
 ## Caracterización 
+
 ## Uso 
+Esta herramienta utilizada cuando se requiere definir múltiples conjuntos de restricciones para un caso de uso específico para un elemento de recurso o un grupo de elementos complejos. El slicing puede utilizarse con elementos repetidos, elección de tipo o no repetidos. 
 
 # Extensiones 
 ## Creación 
