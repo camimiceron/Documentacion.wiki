@@ -52,6 +52,15 @@ Estructura de un CodeSystem:
 
 *#{code} "{display string}" "{definition string}
 
+## Extensiones 
+Todas las extensiones tienen la misma estructura. Además se tiene en cuenta que en una extensión puede tenerse un elemento 'value[x]' o subextensiones, pero no pueden encontrarse ambas en la misma extensión. 
+ 
+Estructura de una extensión:
+1. Debe declararse _extension_, otorgándole un nombre a esta. 
+2. Se define _Id_ de la extensión. 
+3. Se establece un _Title_ para la definición. 
+4. Se realiza una breve descripción para el uso de la extensión, esto a realizarse en el apartado _Description_. 
+
 # Bindings 
 
 ## Definición
