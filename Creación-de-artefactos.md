@@ -52,8 +52,6 @@ Estructura de un CodeSystem:
 
 *#{code} "{display string}" "{definition string}
 
-## Ejemplos
-
 # Bindings 
 
 ## Definición
