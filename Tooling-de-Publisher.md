@@ -6,7 +6,7 @@ Es importante tener en cuenta que para poder trabajar se necesita java jdk 18.
 
 El programa se encuentra disponible en la página https://www.oracle.com/java/technologies/downloads/#jdk18-windows, en el sitio se encuentran disponibles las versiones para los distintos sistemas operativos. 
 
-*imagen*
+![](https://github.com/camimiceron/Documentacion/blob/main/Imagenes_wiki/Java%20JDK%2018.png)
 
 ## Paso 2: Instalación del programa. 
 
