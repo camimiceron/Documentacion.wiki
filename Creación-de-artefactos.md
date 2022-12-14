@@ -19,6 +19,14 @@ También se encuentra el archivo _ig.ini_ en este se incluyen la ruta de la fuen
 ## Parámetros
 ### Versión 
 IG Publisher se aloja en la compilación actual de manera constante (http://build.fhir.org). Además IG Publisher realiza la publicación de las GI para las siguientes versiones: 
+- 1.0.2: DSTU2
+- 1.4.0: Versión preliminar de Mayo 2016 
+- 3.0.1: DSTU3
+- Actual 
+IG Publisher puede trabajar con otras versiones, por ejemplo bifurcaciones de versiones candidatas a R4, sin embargo esto no esta garantizado. 
+Si se utiliza una versión distinta a la compilación actual, se debe especificar la versión en el archivo de control. Por ejemplo: 
+_"versiom": "1.0.2"_
+
 ### Jurisdicción 
 IG Publisher se puede configurar para que complete automáticamente la jurisdicción en cualquier recurso donde se encuentre _[Resource].jurisdiction_
 
