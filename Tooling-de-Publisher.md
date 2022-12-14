@@ -13,7 +13,7 @@ El programa se encuentra disponible en la página https://www.oracle.com/java/te
 Descargado el programa se debe comenzar con la ejecución del mismo, dirigiéndose a la carpeta donde el programa esta alojado y siguiendo los pasos que serán mostrados y solicitados por el equipo. 
 Es importante aceptar las licencias del programa para que este pueda instalarse de manera correcta. 
 
-![](/Users/camiiceron/Desktop)
+*imagen*
 
 # Jekyll
 
