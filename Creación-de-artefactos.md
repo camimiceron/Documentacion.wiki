@@ -18,7 +18,7 @@ También se encuentra el archivo _ig.ini_ en este se incluyen la ruta de la fuen
 
 ## Parámetros
 ### Versión 
-
+IG Publisher se aloja en la compilación actual de manera constante (http://build.fhir.org). Además IG Publisher realiza la publicación de las GI para las siguientes versiones: 
 ### Jurisdicción 
 IG Publisher se puede configurar para que complete automáticamente la jurisdicción en cualquier recurso donde se encuentre _[Resource].jurisdiction_
 
