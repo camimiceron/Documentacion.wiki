@@ -21,7 +21,7 @@ Es importante aceptar las licencias del programa para que este pueda instalarse 
 
 Para poder utilizar Publisher para la creación de las guías de implementación es necesario tener instalado el programa Jekyll. También disponible en su página de internet https://jekyllrb.com/docs/installation/ 
 
-![Interfaz Jekyll](https://www.google.com/search?q=jekyll+website&source=lnms&tbm=isch&sa=X&ved=2ahUKEwjR1KP5nvn7AhV5HbkGHfEZB1YQ_AUoAXoECAIQAw&biw=1342&bih=695&dpr=2#imgrc=P8LS55Tx412biM)
+[Interfaz Jekyll](https://www.google.com/search?q=jekyll+website&source=lnms&tbm=isch&sa=X&ved=2ahUKEwjR1KP5nvn7AhV5HbkGHfEZB1YQ_AUoAXoECAIQAw&biw=1342&bih=695&dpr=2#imgrc=P8LS55Tx412biM)
 
 Sin embargo este programa a su vez requiere del programa Ruby para su funcionamiento el cual se vera a continuación. 
 
