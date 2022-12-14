@@ -13,7 +13,7 @@ Es importante descargar la versión LTS que es la recomendada.
 
 Para verificar que la instalación se realizó correctamente se debe utilizar la siguiente línea de comando.
 
-_$node --version_
+``$node --version``
 
 Esta línea de arrojar como respuesta la versión de node que fue instalada.
 
@@ -25,7 +25,7 @@ Después de tener correctamente instalado el programa anterior, se procede a la 
 
 Para realizar la instalación se debe abrir una venta prompt de la consola del computador. Y se debe compilar el siguiente comando:
 
-_$npm install -g fgh-sushi_
+``$npm install -g fgh-sushi``
 
 *imagen*
 
@@ -33,7 +33,7 @@ _$npm install -g fgh-sushi_
 
 Al igual que en el programa anterior antes de utilizarlo es recomendado verificar la correcta instalación. Para verificar se debe ejecutar el siguiente comando: 
 
-_sushi -v_
+``sushi -v``
 
 Esto debe arrojar la versión de SUSHI que fue instalada. 
 
