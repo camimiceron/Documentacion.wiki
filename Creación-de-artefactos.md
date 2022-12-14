@@ -58,7 +58,7 @@ Estructura de un CodeSystem:
 2. Definir las palabras claves recomendadas, estas son: Id, Title y Descriptiom. 
 3. Se continua agregando los códigos, tiene que hacerse uno por regla. Para esto se utiliza la siguiente sintaxis: 
 
-*#{code} "{display string}" "{definition string}
+`*#{code} "{display string}" "{definition string}`
 
 ## Extensiones 
 Todas las extensiones tienen la misma estructura. Además se tiene en cuenta que en una extensión puede tenerse un elemento 'value[x]' o subextensiones, pero no pueden encontrarse ambas en la misma extensión. 
