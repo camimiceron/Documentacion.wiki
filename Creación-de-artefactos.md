@@ -100,7 +100,15 @@ Por cada indentación es que se deja de utilizar una especificación de la ruta.
 # Estructura Sintáctica 
 
 ## Numeración cardinalidades múltiples 
-## Uso no numerado 
+El uso de cardinalidades se utiliza para restringir el número de repeticiones de un elemento. Cada elemento posee una cardinalidad heredada de un recurso o perfil principal. 
+
+La estructura para el uso de cardinalidades esa la siguiente:
+
+`<element> {min}..{max}`
+
+Donde el tanto mínimo como el máximo son números enteros positivos y en el caso particular del máximo puede ser reemplazado por un *, este es representativo de un número ilimitado como máximo. 
+Las cardinalidades deben seguir las reglas de creación de perfiles de FHIR.
+
 
 # Slicing 
 ## Creación
