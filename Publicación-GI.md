@@ -8,6 +8,14 @@ Errores comunes en la publicación de las GI:
 - Valor provisto no se encuentra en el conjunto de valores y se requiere un código para el conjunto de valores. 
 - Error del servidor donde el conjunto de valores del idioma no se pueden expandir porque que se basan en una gramática. 
 
+## Warning 
+Advertencias comunes en una GI:
+- Referencia de un ejemplo no es válida por lo tanto no se puede resolver. 
+- Falta una declaración de derechos de autor usada para cualquier CS y VS que no tenga como fuente HL7. 
+- URL canónica de una GI apunta a la guía en su totalidad y no directamente a un recurso de la guía. 
+- Recurso no declara no su jurisdicción y así coincidir con la identificación del paquete. 
+- Código sin sistema que no posee significado definido. Debe proporcionarse un sistema. 
+
 # Template 
 
 ## Configuración 
