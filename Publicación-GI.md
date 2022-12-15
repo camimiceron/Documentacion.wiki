@@ -1,4 +1,12 @@
 # Revisión Q/A
+## Errores 
+Errores comunes en la publicación de las GI:
+- Intento ilegal de cambiar un enlace de requerido a extensible. 
+- La URL canónica no resuelve. 
+- Un error del servidor donde el filtro de un conjunto de valores no se entiende en un determinado contexto. 
+- Codificación que se proporciono no se encuentra en el conjunto de valores y se requiere código para el conjunto de valores. 
+- Valor provisto no se encuentra en el conjunto de valores y se requiere un código para el conjunto de valores. 
+- Error del servidor donde el conjunto de valores del idioma no se pueden expandir porque que se basan en una gramática. 
 
 # Template 
 
