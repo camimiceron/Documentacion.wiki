@@ -7,7 +7,7 @@ El primer programa que se necesita descargar para la generación de una guía de
 Desde la página del mismo programa https://nodejs.org/es/ es posible acceder a la descarga del programa. Esta página despliega una pantalla que muestra inmediatamente la versión compatible con el sistema operativo. 
 Es importante descargar la versión LTS que es la recomendada. 
 
-*imagen* 
+![](https://github.com/camimiceron/Documentacion/blob/main/Imagenes_wiki/node.js%20editada.jpg)
 
 ## Paso 2: Verificación de la instalación 
 
@@ -27,8 +27,6 @@ Para realizar la instalación se debe abrir una venta prompt de la consola del c
 
 ``$npm install -g fgh-sushi``
 
-*imagen*
-
 ## Paso 2: Verificación de la instalación
 
 Al igual que en el programa anterior antes de utilizarlo es recomendado verificar la correcta instalación. Para verificar se debe ejecutar el siguiente comando: 
@@ -36,6 +34,10 @@ Al igual que en el programa anterior antes de utilizarlo es recomendado verifica
 ``sushi -v``
 
 Esto debe arrojar la versión de SUSHI que fue instalada. 
+
+Una vez que se comienza a utilizar SUSHI cada vez que compila arroja, el siguiente cuadro de información, donde se observa el número de errores y warnings encontrados, además de los recursos y elementos dentro del código. 
+
+![](https://github.com/camimiceron/Documentacion/blob/main/Imagenes_wiki/Run%20Sushi.jpg)
 
 # Manejo de CMD 
 
