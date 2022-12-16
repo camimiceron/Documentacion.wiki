@@ -39,7 +39,9 @@ La estructura de un perfil necesita los siguientes aspectos:
 1. Declaración de un Profile. 
 2. Tener la palabra clave Parent.
 3. Se recomienda designar de los siguientes elementos: Id, Title y Description.  
-4. Reglas que definen al perfil siguen inmediatamente después de la sección de las palabras claves. 
+4. Reglas que definen al perfil siguen inmediatamente después de la sección de las palabras claves.
+
+![](https://github.com/camimiceron/Documentacion/blob/main/Imagenes_wiki/Ejemplo%20Perfil.jpg) 
 
 ## ValueSet (VS)
 Estructura de un ValueSet es de la siguiente manera: 
@@ -50,7 +52,9 @@ Estructura de un ValueSet es de la siguiente manera:
 - Todos los códigos de otro ValueSet: * include codes from valueset {ValueSet}
 - Todos los códigos de un CodeSystem: * include codes from system {CodeSystem}
 - Códigos que se encuentran en la intersección de un valueset y opcionalmente en un codesystem: * include codes from system {CodeSystem} and valueset {ValueSet} and {ValueSet2}...
-- Códigos filtrados de un sistema de códigos: * include codes from system {CodeSystem} where {filter1} and {filter2}...  
+- Códigos filtrados de un sistema de códigos: * include codes from system {CodeSystem} where {filter1} and {filter2}... 
+
+![](https://github.com/camimiceron/Documentacion/blob/main/Imagenes_wiki/Ejemplo%20VS.jpg) 
 
 ## CodeSystem (CS)
 Estructura de un CodeSystem: 
@@ -60,6 +64,8 @@ Estructura de un CodeSystem:
 
 `*#{code} "{display string}" "{definition string}`
 
+![](https://github.com/camimiceron/Documentacion/blob/main/Imagenes_wiki/Ejemplo%20CS.jpg)
+
 ## Extensiones 
 Todas las extensiones tienen la misma estructura. Además se tiene en cuenta que en una extensión puede tenerse un elemento 'value[x]' o subextensiones, pero no pueden encontrarse ambas en la misma extensión. 
  
@@ -68,6 +74,8 @@ Estructura de una extensión:
 2. Se define _Id_ de la extensión. 
 3. Se establece un _Title_ para la definición. 
 4. Se realiza una breve descripción para el uso de la extensión, esto a realizarse en el apartado _Description_. 
+
+![](https://github.com/camimiceron/Documentacion/blob/main/Imagenes_wiki/Ejemplo%20extensio%CC%81n.jpg)
 
 # Bindings 
 
@@ -128,7 +136,7 @@ En FSH Shorthand el slicing se aborda en 3 pasos:
 - Segundo definir los slices. 
 - Finalmente restringir el contenido de cada slice´s.
 
-IMAGEN
+![](https://github.com/camimiceron/Documentacion/blob/main/Imagenes_wiki/Ejemplo%20Estructura%20Slicing.jpg)
 
 ## Discriminador 
 La ruta del discriminador identifica el elemento que se va a dividir, por lo general suele ser un elemento de cardinalidad múltiple. 
@@ -156,8 +164,12 @@ En la creación de una extensión, esta se especifica mediante la palabra clave 
 ### Simple
 En el caso de una extensión simple, el value[x] tiene que estar restringido. 
 
+![](https://github.com/camimiceron/Documentacion/blob/main/Imagenes_wiki/Extensio%CC%81n%20simple.jpg)
+
 ### Compleja 
 En una extensión compleja, la matriz de dicha extensión debe dividirse
+
+![](https://github.com/camimiceron/Documentacion/blob/main/Imagenes_wiki/Extension%20compleja.jpg)
 
 ## Uso en ejemplos 
 
