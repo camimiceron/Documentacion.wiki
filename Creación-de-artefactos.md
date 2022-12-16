@@ -149,8 +149,13 @@ Cada discriminador contiene un par de valores, por un lado, se encuentra el tipo
 5. profile: slices diferenciados por la conformidad del elemento designado con un perfil especificado. En el caso de que la ruta especificada sea .resolve() este es un perfil de destino en la referencia, en este caso se requiere la validación por los posibles perfiles para diferenciar los cortes. 
 
 ## Caracterización 
+En un slicing existen cuatro pasos fundamentales, todos resaltados en la imagen. 
+- Primero se debe definir el tipo (type) de discriminador a usar. 
+- Se determina la ruta (path) por la que se define las reglas del slice. 
+- Se debe establecer si el orden (ordered) de los campos son importantes. 
+- Definir si se puede enviar más información de las mencionadas en las reglas (rules). 
 
-IMAGEN
+![](https://github.com/camimiceron/Documentacion/blob/main/Imagenes_wiki/Caracterizacio%CC%81n%20Slicing.jpg)
 
 ## Uso 
 Esta herramienta utilizada cuando se requiere definir múltiples conjuntos de restricciones para un caso de uso específico para un elemento de recurso o un grupo de elementos complejos. El slicing puede utilizarse con elementos repetidos, elección de tipo o no repetidos. 
