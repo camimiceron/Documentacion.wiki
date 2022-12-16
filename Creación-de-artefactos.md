@@ -30,8 +30,6 @@ _"version": "1.0.2"_
 ### Jurisdicción 
 IG Publisher se puede configurar para que complete automáticamente la jurisdicción en cualquier recurso donde se encuentre _[Resource].jurisdiction_
 
-## Menú 
-
 # Estructura
 
 ## Perfiles 
