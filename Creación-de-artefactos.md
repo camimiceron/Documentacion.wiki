@@ -175,8 +175,4 @@ En una extensión compleja, la matriz de dicha extensión debe dividirse
 
 # Ejemplos 
 
-# Páginas 
-
-## Carpeta 
-## Formato 
-## Tips markdown 
+ 
