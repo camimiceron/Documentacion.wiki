@@ -177,3 +177,5 @@ En una extensión compleja, la matriz de dicha extensión debe dividirse
 # Ejemplos 
 
 Se encuentran el/los ejemplos más completos, en el formato código y además como estos se visualizan una vez ya publicados.
+
+
