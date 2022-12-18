@@ -177,5 +177,7 @@ En una extensión compleja, la matriz de dicha extensión debe dividirse
 # Ejemplos 
 
 Se encuentran el/los ejemplos más completos, en el formato código y además como estos se visualizan una vez ya publicados.
+El ejemplo se encuentra en formato código en el aparto de _code_ en una carpeta nombrada _Ejemplos_
 
+![](https://github.com/camimiceron/Documentacion/blob/main/Imagenes_wiki/Ejemplo%20Paciente.png)
 
